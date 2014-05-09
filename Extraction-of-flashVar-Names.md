@@ -9,7 +9,5 @@ mangled.asGetProperty = asGetPropertyTrap(namespaces: Namespace [], name: any, f
 
 
 #### For AS2 (AVM1 in Shumway)
-+ Variables are set [here](https://github.com/mozilla/shumway/blob/master/src/flash/display/Loader.js#L328).
-+ So far, it has been observed that two calls have to be proxied :
-    + [avm1GetVariable](https://github.com/mozilla/shumway/blob/master/src/avm1/interpreter.ts#L802), the argument __variableName__ can be our flashVar name if the object for which it is being accessed is **_root**.
-    + [avm1_0x4E_ActionGetMember](https://github.com/mozilla/shumway/blob/master/src/avm1/interpreter.ts#L802), the variable __name__ can be a flashVar if the obj is **_root**.
++ [avm1GetVariable](https://github.com/mozilla/shumway/blob/master/src/avm1/interpreter.ts#L802), the argument __variableName__ can be our flashVar name if the object for which it is being accessed is **_root**.
++ [avm1_0x4E_ActionGetMember](https://github.com/mozilla/shumway/blob/master/src/avm1/interpreter.ts#L802), the variable __name__ can be a flashVar if the obj is **_root**.
