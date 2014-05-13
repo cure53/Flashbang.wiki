@@ -1,4 +1,10 @@
-#### How to run flash files?
+#### How to use Flashbang?
++ Clone the repo.
+
+```
+git clone --recursive https://github.com/mozilla/shumway
+```
+
 + Environment has to be prepared once. Check [this](https://github.com/cure53/Flashbang/wiki/Environment-Setup).
 + Run the server from the **shumway** directory. Just run the following command
 
