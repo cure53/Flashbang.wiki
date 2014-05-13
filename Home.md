@@ -1,5 +1,5 @@
 #### How to run flash files?
-+ Development environment has to be prepared before trying out examples
++ Environment has to be prepared once. Check [this](https://github.com/cure53/Flashbang/wiki/Environment-Setup).
 + Run the server from the **shumway** directory. Just run the following command
 
 ```
