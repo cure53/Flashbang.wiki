@@ -14,7 +14,9 @@ The stage is available through [**swfController**](https://github.com/mozilla/sh
 + Push mouse events into **stage._mouseEvents**.
 + Call **stage._handleMouseButtons** to trigger the handlers
 
-**Method II**
+**Method II [Under Use]**
 + Directly call the triggered methods for displayObjects, i.e if it is a button directly call **_gotoButtonState**.
 
-**PS** : Either way care has to be taken to trigger events properly, i.e triggering a click will require two consequtive button states **over** & **down**.
+**Known Issues :(**
++ Some flash files have initialization animations, all the actions have to be done after this period. There is no solid way to determine this, so proposed method is to let the swf play for variable amount of frames (achieved from **swfController.play**)
++ Inability to reload a flash file in inspector in current Shumway version.
