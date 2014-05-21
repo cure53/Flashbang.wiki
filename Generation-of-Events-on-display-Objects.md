@@ -9,12 +9,12 @@ The stage is available through [**swfController**](https://github.com/mozilla/sh
 
 ##### How to automate this??
 
-**Method I**
+__Method I__
 + Set **stage._mouseTarget** to our required display object.
 + Push mouse events into **stage._mouseEvents**.
 + Call **stage._handleMouseButtons** to trigger the handlers
 
-**Method II [Under Use]**
+__Method II [Under Use]__
 + Directly call the triggered methods for displayObjects, i.e if it is a button directly call **_gotoButtonState**.
 
 **Known Issues :(**
