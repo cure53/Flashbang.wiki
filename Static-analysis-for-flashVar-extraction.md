@@ -1,4 +1,4 @@
-In both the cases, we are using **AST** for static analysis
+In both the cases, we are working on **AST** for static analysis
 
 #### For AS2
 + **Sample** : [Here](http://pastebin.com/PCHBc45m)
