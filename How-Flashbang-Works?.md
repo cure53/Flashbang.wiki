@@ -1,0 +1,21 @@
+#### How to Read?
++ The following document will try to outline with appropriate links, on how flashbang works
++ Unless specified, the statement is valid for both AS2 & AS3.
+
+#### Detection of FlashVars
+
++ [Runtime detection](https://github.com/cure53/Flashbang/wiki/Runtime-detection-of-flashVars)
++ [Static detection](https://github.com/cure53/Flashbang/wiki/Static-detection-of-flashVars)
+
+**NOTE:** Both these methods are always running irrespective of detection mode for max coverage.
+
+#### Detection Modes
+
+Flashbang involves two detection modes
+
++ Simple - SWF is loaded into shumway and wait for some time (or) frames
++ Complex - SWF is loaded into shumway and [events are generated on display objects](https://github.com/cure53/Flashbang/wiki/Event-generation-on-display-Objects) after certain time (or) certain number of frames.
+
+**NOTE:** Simple is the default mode, but complex mode can be used by passing **complexDetection=true** in the inspector url.
+
+**NOTE**: Ideally static analysis must catch a variable before runtime does, but this is not always the case. i.e consider cases like dynamic variable calculation, obfuscation etc..
