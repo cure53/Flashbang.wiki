@@ -20,3 +20,5 @@ _Method II [Under Use]_
 **Known Issues :(**
 + Some flash files have initialization animations, all the actions have to be done after this period. There is no solid way to determine this, so proposed method is to let the swf play for variable amount of frames (achieved from **swfController.play**)
 + Inability to reload a flash file in inspector in current Shumway version.
+
+**Commit** : https://github.com/cure53/Flashbang/commit/63c2b63a99dce80e4d20472daa2d21f0b56b5b0c
