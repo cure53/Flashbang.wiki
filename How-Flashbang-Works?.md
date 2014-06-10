@@ -3,7 +3,9 @@
 + [Runtime detection](https://github.com/cure53/Flashbang/wiki/Runtime-detection-of-flashVars)
 + [Static detection](https://github.com/cure53/Flashbang/wiki/Static-detection-of-flashVars)
 
-**NOTE:** Both these methods are always running irrespective of detection mode for max coverage.
+**NOTE0:** Ideally static analysis must catch a variable before runtime does, but this is not always the case. i.e consider cases like dynamic variable calculation, obfuscation etc..
+
+**NOTE1:** Both these methods are always running irrespective of detection mode for max coverage.
 
 #### Detection Modes
 
