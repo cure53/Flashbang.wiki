@@ -13,5 +13,3 @@ Flashbang involves two detection modes
 + **Complex** - File is loaded into shumway and [events are generated on display objects](https://github.com/cure53/Flashbang/wiki/Event-generation-on-display-Objects) after certain time (or) certain number of frames.
 
 **NOTE:** Simple is the default mode, but complex mode can be used by passing **complexDetection=true** in the inspector url.
-
-**NOTE**: Ideally static analysis must catch a variable before runtime does, but this is not always the case. i.e consider cases like dynamic variable calculation, obfuscation etc..
