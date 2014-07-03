@@ -6,10 +6,10 @@ git clone --recursive https://github.com/mozilla/shumway
 ```
 
 + Environment has to be prepared once. Check [this](https://github.com/cure53/Flashbang/wiki/Environment-Setup).
-+ Run the server from the **shumway** directory. Just run the following command
++ Run a web server from the root directory. Just run the following command if you have python
 
 ```
-make server
+python2 -m SimpleHTTPServer
 ```
 
 + Visit **/examples/inspector/inspector.html**. Console to logging is enabled by default. So keep developer tools open.
