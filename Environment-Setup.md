@@ -12,7 +12,10 @@
 
 #### Setup :
 
-After that run `make bootstrap` inside **shumway** folder to setup tools such as node.js libraries, SpiderMonkey JS shell, and Tamarin avmshell. That will also build playerglobal library.
+Now traverse into the **shumway** folder: `cd shumway`
+And run `git init`
+
+After that run `make bootstrap` inside that **shumway** folder to setup tools such as node.js libraries, SpiderMonkey JS shell, and Tamarin avmshell. That will also build playerglobal library.
 
 #### Optional Requirements :
 
