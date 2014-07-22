@@ -1,33 +1,31 @@
-#### Requirements :
+Flashbang needs a bit of a setup before you can run it successfully. 
+It takes about 5 minutes to get there so don't worry:
 
-* node.js version 0.8+ (http://nodejs.org/download/);
+### Requirements:
 
-  ```
-  sudo apt-get install nodejs
-  ```
+* node.js version 0.8+: `sudo apt-get install nodejs`
+* grunt-cli: `npm install -g grunt-cli`
+* Java version 1.6+ (sorry for that, use a VM maybe)
+* and, of course, git: `sudo apt-get install git`
 
-* grunt-cli (`npm install -g grunt-cli`)
-* Java version 1.6+;
-* and, of course, git.
+### Setup:
 
-#### Setup :
+* Make sure you have the tools mentioned above installed 
+* Now traverse into the `shumway` folder: `cd shumway`
+* Then run `git init`
+* Then run `make bootstrap` to install necessary libs
 
-Now traverse into the **shumway** folder: `cd shumway`
-And run `git init`
+### Optional Stuff:
 
-After that run `make bootstrap` inside that **shumway** folder to setup tools such as node.js libraries, SpiderMonkey JS shell, and Tamarin avmshell. That will also build playerglobal library.
+Additional utilities might be needed for later versions:
 
-#### Optional Requirements :
-
-Additional utils might be needed (**not required at present**):
-* For Tamarin's AVM2 tests:
-
+* For doing Tamarin's AVM2 tests:
   ```
   sudo apt-get install mercurial
   make -C utils/ install-tamarin-src install-tamarin-tests
   ```
-* Flex SDK tools:
 
+* For running tests against Flex files:
   ```
   make -C utils/ install-flex-sdk
   ```
