@@ -22,3 +22,8 @@ There are certain sinks which can be abused for xss when unsanitized user input 
 + So, we carefully store the data and the sink it ends up using `console.logSinkCall`
 + At the end of the run, **Controller** checks if any user supplied flashVar data is present
 + We display the matches as vulnerable sink calls
+
+
+#### Joining Pieces
+
+The whole data of flashVars and their sinks is used to determine the type of payloads that can be used for testing
