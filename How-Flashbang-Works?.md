@@ -14,3 +14,11 @@ Flashbang involves two detection modes
 + **Complex** - File is loaded into shumway and [events are generated on display objects](https://github.com/cure53/Flashbang/wiki/Event-generation-on-display-Objects) after certain time (or) certain number of frames.
 
 **NOTE:** Simple is the default mode, but complex mode can be used by passing **complexDetection=true** in the inspector url.
+
+#### Detection of sink calls
+
+There are certain sinks which can be abused for xss when unsanitized user input is fed to them. Some sinks can be seen [here](https://code.google.com/p/doctype-mirror/wiki/ArticleFlashSecurity). Flashbang proxies those calls to determine if user supplied data is ending up in those sinks.
+
++ So, we carefully store the data and the sink it ends up using `console.logSinkCall`
++ At the end of the run, **Controller** checks if any user supplied flashVar data is present
++ We display the matches as vulnerable sink calls
