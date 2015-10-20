@@ -6,6 +6,7 @@ It takes about 5 minutes to get there so don't worry:
 * node.js version 0.8+: `sudo apt-get install nodejs`
 * npm: `sudo apt-get install npm`
 * grunt-cli: `npm install -g grunt-cli`
+* unzip: `sudo apt-get install unzip`
 * Java version 1.6+ (sorry for that, use a VM maybe)
 * and, of course, git: `sudo apt-get install git`
 
